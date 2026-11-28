@@ -85,6 +85,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": ["HealthAndBeautyBusiness", "Physiotherapist"],
               name: "MAE — Move Adapt Evolve",
+              legalName: "Hal13 B.V.",
               description: "Fysiotherapie en leefstijlcoaching. Persoonlijke begeleiding voor duurzaam herstel en een gezondere levensstijl.",
               url: "https://moveadaptevolve.nl",
               logo: "https://HAL13xMAE.b-cdn.net/og-image.jpg",

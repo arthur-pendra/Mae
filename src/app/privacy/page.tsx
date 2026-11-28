@@ -34,11 +34,14 @@ export default function PrivacyPage() {
             <span className={styles.number}>01</span> Wie is verantwoordelijk
           </h2>
           <p className="par">
-            M.A.E. Coaching en Fysiotherapie is verantwoordelijk voor de verwerking van je
-            persoonsgegevens zoals beschreven in deze verklaring.
+            MAE (Move Adapt Evolve) is een handelsnaam van Hal13 B.V. Hal13 B.V. is
+            verantwoordelijk voor de verwerking van je persoonsgegevens zoals beschreven in deze
+            verklaring.
           </p>
           <ul className={styles.list}>
+            <li>Hal13 B.V., handelend onder de naam MAE</li>
             <li>Waalbroek 3, 6369 TE Simpelveld</li>
+            <li>KvK-nummer 99092824</li>
             <li>
               <a href="mailto:info@moveadaptevolve.nl" className={styles.link}>
                 info@moveadaptevolve.nl

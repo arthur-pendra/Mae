@@ -97,7 +97,10 @@ export default function ParticleFooter() {
         <>
           {/* Mobile: socials + legal above CTA buttons */}
           <div className={styles.footerMobileBottom}>
-            <Link href="/privacy" className={styles.footerMobileLegalLink}>Privacy</Link>
+            <div className={styles.footerMobileLegal}>
+              <Link href="/privacy" className={styles.footerMobileLegalLink}>Privacy</Link>
+              <Link href="/algemene-voorwaarden" className={styles.footerMobileLegalLink}>Voorwaarden</Link>
+            </div>
             <div className={styles.footerMobileSocials}>
               <a
                 href="https://www.instagram.com/m.a.e.coaching.fysiotherapie/"
@@ -130,6 +133,7 @@ export default function ParticleFooter() {
           <span className={styles.bottomBarText}>
             &copy; 2026 M.A.E. All rights reserved.
             <Link href="/privacy" className={styles.bottomBarLegal}>Privacy</Link>
+            <Link href="/algemene-voorwaarden" className={styles.bottomBarLegal}>Algemene voorwaarden</Link>
           </span>
           <div className={styles.bottomBarSocials}>
             <a

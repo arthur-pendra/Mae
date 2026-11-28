@@ -245,6 +245,12 @@
   display: none;
 }
 
+.footerMobileLegal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1em;
+}
+
 .footerMobileSocials {
   display: none;
 }

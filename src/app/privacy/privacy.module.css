@@ -139,6 +139,11 @@
     font-size: var(--font-h3);
   }
 
+  /* Lange titels (zoals "Voorwaarden") passen anders niet op een telefoon */
+  .titleCompact {
+    font-size: calc(var(--font-h3) * 0.88);
+  }
+
   .header {
     margin-bottom: 3em;
   }
